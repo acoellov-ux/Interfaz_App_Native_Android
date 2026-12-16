@@ -8,15 +8,17 @@
     <ImageView
         android:layout_width="match_parent"
         android:layout_height="200dp"
-        android:src="@drawable/header_uteq"
+        android:src="@drawable/navheader_uteq"
         android:scaleType="centerCrop" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Cristian"
+        android:text="Alejandro Coello"
         android:textAppearance="@style/TextAppearance.AppCompat.Large.Inverse"
         android:textStyle="bold"
+        android:shadowColor="#80000000"
+        android:shadowRadius="4"
         android:layout_gravity="bottom"
         android:layout_marginBottom="10dp"
         android:layout_marginLeft="10dp" />
@@ -27,7 +29,7 @@
         android:layout_height="60dp"
         android:layout_gravity="bottom"
         android:layout_marginBottom="50dp"
-        android:src="@drawable/me"
+        android:src="@drawable/user"
         app:civ_border_color="#FF000000"
         app:civ_border_width="2dp" />
 
